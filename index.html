@@ -30,12 +30,12 @@
 
     <header>
         <div class="logo-container">
-            <img src="img/icon.png" alt="Escudo de Independiente">
+            <img src="img/icon.png" alt="Escudo del Club Atlético Independiente">
             <h2>Info Infierno</h2>
         </div>
         <nav>
             <ul>
-                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#informacion">El Club</a></li>
                 <li><a href="#ubicacion">Ubicación</a></li>
                 <li><a href="#asociate">Asóciate</a></li>
@@ -121,7 +121,8 @@
             <h2>Hacete socio del Rey de Copas</h2>
             <p class="contacto-info">Teléfono sede: (011) 4201-7634 | Email: socios@clubaindependiente.com.ar</p>
 
-            <form action="https://formspree.io/f/meaeqwwr" method="POST" class="formulario">
+            <form id="form-contacto" action="https://formspree.io/f/meaeqwwr" method="POST" class="formulario"
+                novalidate>
 
                 <div class="campo-form">
                     <label for="nombre">Nombre y apellido:</label>
@@ -138,15 +139,24 @@
                     <input type="tel" id="telefono" name="telefono" required placeholder="1122334455">
                 </div>
 
+                <div class="campo-form">
+                    <label for="mensaje">Mensaje o consulta:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required
+                        placeholder="Contanos un poco sobre vos"></textarea>
+                </div>
+
                 <button type="submit">Enviar Solicitud</button>
+                <p id="mensaje-form" class="mensaje-form" role="status" aria-live="polite"></p>
             </form>
         </section>
 
     </main>
 
     <footer>
-        <p>&copy; 2026 - Info Infierno - Seoane Leandro - Curso TalentoTech</p>
+        <p>&copy; 2026 - Info Infierno - Seoane Leandro - Curso TalentoTech Front End JS</p>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 

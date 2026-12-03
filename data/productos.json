@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "titulo": "Camiseta CAI Titular",
+        "descripcion": "Camiseta oficial roja con escudo bordado y tela respirable de alto rendimiento.",
+        "precio": 170000,
+        "imagen": "../img/camisetaTitular.png"
+    },
+    {
+        "id": 2,
+        "titulo": "Camiseta CAI Suplente",
+        "descripcion": "Modelo alternativo blanco con detalles en rojo y calce cómodo para el día a día.",
+        "precio": 170000,
+        "imagen": "../img/camisetaSuplente.png"
+    },
+    {
+        "id": 3,
+        "titulo": "Short CAI Titular",
+        "descripcion": "Short oficial rojo con cintura elástica, cordón ajustable y escudo bordado.",
+        "precio": 90000,
+        "imagen": "../img/shortTitular.png"
+    },
+    {
+        "id": 4,
+        "titulo": "Short CAI Suplente",
+        "descripcion": "Short alternativo blanco liviano, ideal para entrenar o combinar con la casaca.",
+        "precio": 90000,
+        "imagen": "../img/shortSuplente.png"
+    },
+    {
+        "id": 5,
+        "titulo": "Buzo CAI de Entrenamiento",
+        "descripcion": "Buzo con cordones ajustables, interior frizado suave y detalles institucionales del Rey de Copas.",
+        "precio": 80000,
+        "imagen": "../img/buzoEntrenamiento.png"
+    },
+    {
+        "id": 6,
+        "titulo": "Gorra CAI Oficial",
+        "descripcion": "Gorra clásica con visera curva, ajuste trasero regulable y escudo frontal.",
+        "precio": 45000,
+        "imagen": "../img/gorra.png"
+    },
+    {
+        "id": 7,
+        "titulo": "Campera CAI Rompevientos",
+        "descripcion": "Campera liviana resistente al viento y llovizna con bolsillos laterales con cierre.",
+        "precio": 90000,
+        "imagen": "../img/camperaRompevientos.png"
+    },
+    {
+        "id": 8,
+        "titulo": "Pantalon CAI Jogging",
+        "descripcion": "Pantalon Jogging azul con detalles rojos y blancos, escudo bordado y cordon ajustable.",
+        "precio": 70000,
+        "imagen": "../img/pantalonJogging.png"
+    }
+]

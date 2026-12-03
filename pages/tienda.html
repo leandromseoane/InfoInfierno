@@ -27,7 +27,7 @@
 <body>
     <header>
         <div class="logo-container">
-            <img src="../img/icon.png" alt="escudo">
+            <img src="../img/icon.png" alt="Escudo del Club Atlético Independiente">
             <h2>Info Infierno</h2>
         </div>
         <nav>
@@ -42,16 +42,105 @@
         </nav>
     </header>
 
-    <div class="portada-seccion">
-        <h2>PROXIMAMENTE</h2>
-    </div>
+    <main>
+        <section class="tienda-banner">
+            <h1>Info Infierno Tienda</h1>
+            <p>Vestí los colores del Orgullo Nacional con nuestra indumentaria oficial.</p>
+        </section>
 
-    <section id="informacion" class="info-seccion">
-    </section>
+        <section class="tienda-seccion">
+            <div class="tienda-layout">
+                <div class="catalogo-columna">
+                    <h2>Productos Disponibles</h2>
+                    <div id="productos-container" class="productos-flex" aria-live="polite">
+                        <p class="estado-carga">Cargando productos...</p>
+                    </div>
+                </div>
+
+                <aside id="carrito-panel" class="carrito-fijo" aria-label="Carrito de compras">
+                    <div class="carrito-header">
+                        <h2>Tu Carrito</h2>
+                        <span id="contador-badge" class="carrito-badge">0 ítems</span>
+                    </div>
+
+                    <div id="carrito-items" class="carrito-items">
+                        <p class="carrito-vacio">Tu carrito está vacío.</p>
+                    </div>
+
+                    <div class="carrito-footer">
+                        <div class="carrito-total">
+                            <span>Total:</span>
+                            <strong id="carrito-total">$0</strong>
+                        </div>
+                        <div class="carrito-acciones">
+                            <button type="button" id="btn-finalizar" class="btn-comprar">Finalizar Compra</button>
+                            <button type="button" id="btn-vaciar" class="btn-secundario">Vaciar</button>
+                        </div>
+                        <p id="mensaje-tienda" class="mensaje-tienda" role="status" aria-live="polite"></p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="resenas" class="resenas-seccion">
+            <h2>Reseñas de Nuestros Hinchas</h2>
+            <p class="resenas-subtitulo">La opinión de quienes ya visten los colores del Rey de Copas.</p>
+
+            <div class="resenas-grid">
+                <article class="resena-card">
+                    <div class="resena-header">
+                        <h3>Leandro Seoane</h3>
+                        <span class="resena-estrellas"
+                            aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                    <p class="resena-producto">Compró: Camiseta Titular</p>
+                    <p class="resena-texto">"Excelente calidad de tela y el escudo bordado está impecable. Llegó rápido
+                        a Sarandí y el talle es tal cual la guía."</p>
+                </article>
+
+                <article class="resena-card">
+                    <div class="resena-header">
+                        <h3>Nicolas Fernandez</h3>
+                        <span class="resena-estrellas"
+                            aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                    <p class="resena-producto">Compró: Buzo de Entrenamiento</p>
+                    <p class="resena-texto">"Súper abrigado y cómodo para quedarse toda la noche codeando por mas
+                        frio que haga. Muy buena atención
+                        y presentación del paquete."</p>
+                </article>
+
+                <article class="resena-card">
+                    <div class="resena-header">
+                        <h3>Maximiliano Meza</h3>
+                        <span class="resena-estrellas"
+                            aria-label="4 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                    </div>
+                    <p class="resena-producto">Compró: Camiseta Suplente + Gorra</p>
+                    <p class="resena-texto">"La casaca blanca con detalles rojos es hermosa, muy parecida a la que use
+                        cuando le hice dos goles a Argentinos Juniors. La gorra tiene muy buenas
+                        terminaciones. ¡Vamos Rojo!"</p>
+                </article>
+
+                <article class="resena-card">
+                    <div class="resena-header">
+                        <h3>Jadson Viera</h3>
+                        <span class="resena-estrellas"
+                            aria-label="5 de 5 estrellas">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </div>
+                    <p class="resena-producto">Compró: Campera Rompevientos</p>
+                    <p class="resena-texto">"Liviana, impermeable y con cierres resistentes. Ideal para salir a cazar
+                        utopias imposibles."</p>
+                </article>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 - Info Infierno - Seoane Leandro - Curso TalentoTech</p>
+        <p>&copy; 2026 - Info Infierno - Seoane Leandro - Curso TalentoTech Front End JS</p>
     </footer>
+
+    <script src="../js/script.js"></script>
 </body>
 
 </html>
