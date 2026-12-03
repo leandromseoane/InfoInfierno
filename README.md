@@ -33,5 +33,4 @@ InfoInfierno/
 └── index.html              # Página principal (Inicio, El Club, Ubicación y Asóciate)
 ```
 
-**Desarrollado por Leandro Seoane**
-**Curso Talento Tech - Front End JS**
+**Desarrollado por Leandro Seoane | Curso Talento Tech - Front End JS 2026**
